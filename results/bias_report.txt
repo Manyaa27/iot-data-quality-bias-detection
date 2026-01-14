@@ -1,0 +1,9 @@
+=== SENSOR BIAS REPORT (HISTORICAL BASELINE) ===
+
+Baseline window: First 20% of data
+Bias threshold: �1.0 �C
+
+sensor_id  baseline_mean  overall_mean  bias_from_baseline bias_flag
+       S1          23.96         23.68               -0.28        NO
+       S2          21.04         20.79               -0.26        NO
+       S3          22.35         23.56                1.21       YES

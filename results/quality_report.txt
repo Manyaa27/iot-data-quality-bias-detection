@@ -1,0 +1,13 @@
+=== MISSING VALUE CHECK ===
+id: 0 missing values
+timestamp: 0 missing values
+sensor_id: 0 missing values
+temperature: 50 missing values
+humidity: 0 missing values
+location: 0 missing values
+
+=== INVALID TEMPERATURE VALUES ===
+Invalid temperature records: 8
+
+=== DUPLICATE RECORD CHECK ===
+Duplicate timestamp-sensor pairs: 0
